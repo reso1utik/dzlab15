@@ -22,7 +22,7 @@
 7. **Конец**
 
 ### Блок-схема
-![Блок-схема лаб 15](https://github.com/reso1utik/dzlab15/blob/main/blok_skhema_lab15.png)
+![Блок-схема лаб 15](https://github.com/reso1utik/dzlab15/blob/main/dzlab15.png)
 
 ## 2. Реализация программы
 
